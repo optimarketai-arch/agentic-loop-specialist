@@ -337,11 +337,11 @@ THE BRIDGE
       try {
         status.textContent = 'Finding the angle...';
 
-        const response = await fetch('https://api.anthropic.com/v1/messages', {
+        const response = await fetch('https://agentic-loop-worker.123gjprince.workers.dev', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            model: 'claude-sonnet-4-6',
+            model: 'claude-haiku-4-5',
             max_tokens: 1000,
             system: systemPrompt,
             messages: [{
